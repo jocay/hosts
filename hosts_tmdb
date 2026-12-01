@@ -1,8 +1,8 @@
 # TMDB Hosts Start
-18.155.173.2		www.themoviedb.org
-52.85.132.60		api.themoviedb.org
-169.150.249.164		image.tmdb.org
-18.155.173.53		api.tmdb.org
-# Update Time: 2026-11-30 05:08:13 (UTC+8) 
+3.169.173.22		www.themoviedb.org
+3.169.173.116		api.themoviedb.org
+169.150.249.169		image.tmdb.org
+3.175.34.24		api.tmdb.org
+# Update Time: 2026-12-01 11:32:14 (UTC+8) 
 # Update URL: https://raw.githubusercontent.com/oopsunix/hosts/main/hosts_tmdb
 # TMDB Hosts End
